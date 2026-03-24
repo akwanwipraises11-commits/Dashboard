@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+
+<style>
+    .body{
+        background: #f5f6fa;
+        overflow-x: hidden;
+    }
+.hero-section{
+    background: linear-gradient(135deg, #6a5af9,#8c7bff);
+}
+
+.nav-link{
+    color: #555;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.nav-link:hover{
+    background: #6a5af9;
+}
+
+.nav-link.active{
+    background: #6a5af9;
+    color: white;
+}
+
+.card:hover{
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+.main{
+    overflow-y: auto;
+    scroll-behavior: smooth;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.main::-webkit-scrollbar{
+    display: none;
+}
+.scroll-hidden{
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+}
+
+::-webkit-scrollbar{
+    display: none;
+    scroll-snap-align: start;
+}
+
+.main,aside{
+    overflow: auto;
+}
+
+</style>
+
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <div class="container-fluid vh-100">
+            <div class="row h-100">
+                <aside class="col-lg-2 col-md-3 d-none d-md-flex bg-light min-vh-100 p-3 flex-column shadow-sm"> 
+                         <h4 class="mb-4"> coursue</h4>
+                         <p>overview</p>
+                         <nav class="nav flex-colmn">
+                               <a href=""><img src="images/6933386.png" class="rounded-circle mx-auto mb-3 ml-4" width="40"  alt=""></a>
+                                Dashboard   
+                         </nav>
+                         <nav class="nav flex-colmn">
+                               <a href=""><img src="images/vector-inbox-icon.jpg" class="rounded-circle mx-auto mb-3 ml-4" width="40"  alt=""></a>
+                                inbox   
+                         </nav>
+                         <nav class="nav flex-colmn">
+                               <a href=""><img src="images/1159627.png" class="rounded-circle mx-auto mb-3 ml-4" width="40"  alt=""></a>
+                                Task
+                         </nav>
+                         <nav class="nav flex-colmn">
+                               <a href=""><img src="images/pngtree-task-icon-for-your-project-png-image_1520262.jpg" class="rounded-circle mx-auto mb-3 ml-4" width="40"  alt=""></a>
+                                Lesson   
+                         </nav>
+                         <nav class="nav flex-colmn">
+                               <a href=""><img src="images/681494.png" class="rounded-circle mx-auto mb-3 ml-4" width="40"  alt=""></a>
+                                group  
+                         </nav>
+
+                         <p class="mt-4">friends</p>
+
+                 <nav class="nav flex-colmn">
+                               <a href=""><img src="images/0fe9bba766201d818d6c5dea51a28957.jpg" class="rounded-circle mx-auto mb-3 ml-4" width="40"  alt=""></a>
+                             Baghas  
+                         </nav>
+                 <nav class="nav flex-colmn">
+                               <a href=""><img src="images/flat-cartoon-character-man-head-isolated-on-a-transparent-background-free-png.png" class="rounded-circle mx-auto mb-3 ml-4" width="40"  alt=""></a>
+                               Sir Dandy 
+                         </nav>
+                 <nav class="nav flex-colmn">
+                               <a href=""><img src="images/illustration-du-jeune-homme-souriant_1308-176532.jpg" class="rounded-circle mx-auto mb-3 ml-4" width="40"  alt=""></a>
+                                John  
+                         </nav>
+                             
+                            
+
+                         <p class="mt-4">Settings</p>
+
+                         <nav class="nav flex-colmn">
+                               <a href=""><img src="images/126472.png" class="rounded-circle mx-auto mb-3 ml-4 gap-3" width="40"  alt=""></a>
+                                Settings  
+                         </nav><nav class="nav flex-colmn">
+                               <a href=""><img src="images/red-logout-icon-on-white-260nw-2533027557.jpg" class="rounded-circle mx-auto mb-3 ml-4" width="40"  alt=""></a>
+                                logout  
+                         </nav>
+
+                </aside>
+
+                
+
+         
+    <main class="col-md-6 col-lg-7 p-4 overflow-auto vh-100">
+<header class="   p-5 text-center w-100">
+<div class="container ">
+    <div class="row justify-content-between align-items-center d-flex mb-4">
+        <button class="btn d-md-none ">=</button>
+    <div class="col-md-6 flex-grow-1 mx-4">
+        <div class="input-group">
+            <input type="text" class="form-control  rounded-pill" placeholder="search your course...">
+
+<div class="d-flex-align-items-center gap-4 ms-auto">
+  
+                   
+                  </div>
+
+                  </div>
+        </div>
+        
+    </header>
+
+<section class="hero-section py-5 bg-primary rounded-4x ">
+    <div class="container">
+        <div class=" p-4 p-md-5 text-white rounded-4 hero-section position-relative overflow-hidden">
+    <img src="images/yellow-sparkle-png-sticker-cute-free-png-rawpixel--comrawpixel6619706.jpg" class="position-absolute opacity-50 w-100" style="top: -200px; right:40px; "  alt="">
+
+        <div class="col-md-12 mb-4 mb-lg-0">
+        <div class="row align-items-center">
+            <p class="text-white">ONLINE COURSE</p>
+            <h2 class="display-5 fw-bold text-white">Sharpen your skills with professional online courses</h2>
+            
+</div>
+
+
+
+
+<button class="btn- btn-primary mt-3 bg-dark rounded-pill text-white">Join now</button>
+
+<div class="col-md-12 text-center">
+    <img src="" alt="">
+
+</div>
+    </div>
+    </div>
+</div>
+</section >
+
+<section class="py-3 mb-4 bg-light">
+    <div class="container">
+        <div class="row g-3">
+
+           <div class="col-lg-3 col-md-6">
+            <div class="card text-center border-2 shadow-sm p-3">
+                <div class="d-flex align-items-center">
+                    <img src="images/shine-star-cluster_78370-4546.jpg" class="rounded-circle mx-auto mb-3 ml-4 me-3" width="40"  alt="">
+                <h6 class="mb-0 fw-semibold">UI/UX</h6>
+<small>4/8 watched</small>
+            </div>
+            </div>
+             </div>
+           <div class="col-lg-3 col-md-6">
+            <div class="card text-center border-2 shadow-sm p-3">
+                <div class="d-flex align-items-center">
+                    <img src="images/shine-star-cluster_78370-4546.jpg" class="rounded-circle mx-auto mb-3 ml-4 me-3" width="40"  alt="">
+                <h6 class="mb-0 fw-semibold">Branding</h6>
+<small>7/12 watched</small>
+            </div>
+            </div>
+             </div>
+           <div class="col-lg-3 col-md-6">
+            <div class="card text-center border-2 shadow-sm p-3">
+                <div class="d-flex align-items-center">
+                    <img src="images/shine-star-cluster_78370-4546.jpg" class="rounded-circle mx-auto mb-3 ml-4 me-3" width="40"  alt="">
+                <h6 class="mb-0 fw-semibold">Fontend</h6>
+<small>7/10 watched</small>
+            </div>
+            </div>
+             </div>
+           <div class="col-lg-3 col-md-6">
+            <div class="card text-center border-2 shadow-sm p-3">
+                <div class="d-flex align-items-center">
+                    <img src="images/shine-star-cluster_78370-4546.jpg" class="rounded-circle mx-auto mb-3 ml-4 me-3" width="40"  alt="">
+                <h6 class="mb-0 fw-semibold">Mobile App</h6>
+<small>4/12 watched</small>
+            </div>
+            </div>
+             </div>
+
+
+        </div>
+    </div>
+
+</section>
+
+<section class="py-4">
+    <div class="container">
+
+ <div class="d-flex overflow-auto justify-content-betwen align-items-center mt-4 mb-3" >
+                     
+                    
+
+        <div class="row g-3">
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card border-0 shadow-sm  rounded-4 overflow-hidden">
+                <div class="card-body">
+                    <h5 class="text-muted small fw-bold"> continue watching </h5>
+
+                    <img src="images/YwxgsZX483n6Oa1UIAQhzXiYQ90F0PDOYytt66At.jpg" class="card-img-top" alt="">
+
+
+                            <div class=" progress mb-3" style="height: 6px;">
+                                <div class="progress-bar bg-primary" style="width: 60%;"> </div>
+
+</div>
+
+<div class="d-flex align-items-center justify-content-between mt-3 small text-muted"></div>
+
+<span>
+    
+<img src="images/9f8a970b840f13591e4fce8fee6823c2-boy-cartoon-head-5.png" class="rounded-circle" width="30" alt=""> mentor
+                  
+      
+</span>
+
+                        </div>
+
+                </div>
+
+            </div>
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card border-0 shadow-sm  rounded-4 overflow-hidden">
+                <div class="card-body">
+                    <h5 class="text-muted small fw-bold"> continue watching </h5>
+
+                    <img src="images/YwxgsZX483n6Oa1UIAQhzXiYQ90F0PDOYytt66At.jpg" class="card-img-top" alt="">
+
+
+                            <div class=" progress mb-3" style="height: 6px;">
+                                <div class="progress-bar bg-primary" style="width: 60%;"> </div>
+
+</div>
+
+<div class="d-flex align-items-center justify-content-between mt-3 small text-muted"></div>
+
+<span>
+    
+<img src="images/9f8a970b840f13591e4fce8fee6823c2-boy-cartoon-head-5.png" class="rounded-circle" width="30" alt=""> mentor
+                  
+      
+</span>
+
+                        </div>
+
+                </div>
+
+            </div>
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card border-0 shadow-sm  rounded-4 overflow-hidden">
+                <div class="card-body">
+                    <h5 class="text-muted small fw-bold"> continue watching </h5>
+
+                    <img src="images/YwxgsZX483n6Oa1UIAQhzXiYQ90F0PDOYytt66At.jpg" class="card-img-top" alt="">
+
+
+                            <div class=" progress mb-3" style="height: 6px;">
+                                <div class="progress-bar bg-primary" style="width: 60%;"> </div>
+
+</div>
+
+<div class="d-flex align-items-center justify-content-between mt-3 small text-muted"></div>
+
+<span>
+    
+<img src="images/9f8a970b840f13591e4fce8fee6823c2-boy-cartoon-head-5.png" class="rounded-circle" width="30" alt=""> mentor
+                  
+      
+</span>
+
+                        </div>
+
+                </div>
+
+            </div>
+
+</section>
+
+</main>
+   
+<aside class="col-md-3 col-lg-3 bg-white min-vh-100 p-4 shadow-sm border-0 overflow-auto">
+
+    <div class="card border-0 shadow-sm mb-4">
+        <div class="card-body">
+    <h6 class="fw-bold mb-4 "> Statistics</h6>
+</div>
+</div>
+
+    <div class="mb-4">
+        <div class="d-flex align-items-end justify-content-between gap-2" style="height: 120px;">
+            <div class="bg-primary rounded"  style="height: 60%; width:18%;"></div>
+            <div class="bg-primary rounded"  style="height: 20%; width:18%;"></div>
+            <div class="bg-primary rounded"  style="height: 70%; width:18%;"></div>
+            <div class="bg-primary rounded"  style="height: 40%; width:18%;"></div>
+            <div class="bg-primary rounded"  style="height: 90%; width:18%;"></div>
+           
+         
+
+        </div>
+    </div>
+
+    <div class="d-flex justify-content-between mt-2 small text-muted">
+        <span>mon</span>
+        <span>tues</span>
+        <span>wed</span>
+        <span>thurs</span>
+        <span>fri</span>
+
+    </div>
+
+<div class="position-relative d-flex justify-content-center mb-3">
+    <svg width="120" height="120">
+        <circle cx="60" cy="60" r="50" stroke="#e6e6e6" stroke-width="10" fill="none"> </circle>
+        <circle cx="60" cy="60" r="50" stroke="#6a5af9" stroke-width="10" fill="none" stroke-dasharray="314" strok-dashoffset="80" stroke-linecap="round" transform="rotate(-90 60 60)"> </circle>
+
+    </svg>
+    <img src="images/222174.jpg" class="rounded-circle position-absolute mb-3" alt="" width="70" height="70" style="top: 30px;">
+
+</div>
+
+ <p class="mt-2 text-primary fw-semibold"> 75% completed</p>
+
+
+     <div class="card border-0 shadow-sm mb-4 ">
+        <div class="card-body text-center">
+            <h6 class="fw-bold mb-4">learning Progress</h6>
+
+            
+            <div class="d-flex justify-content-between mb-1 position-absolute top-50 start-50 translate-middle " >
+            <small class="text-muted mb-1">UI/UX Masterclass</small>
+            
+            </div>
+
+            <div class="progress mt-2" style="height: 8px;">
+                <div class="progress-bar bg-primary" style="width:75% ;"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+<div class="card border-0 shadow-sm bg-light">
+    <div class="card-body">
+          
+    <h6 class="fw-bold mb-3 ">Your Mentor</h6>
+    </div>
+    </div>
+
+
+
+    <div class="d-flex align-items-center mb-3 mt-4">
+        <img src="images/9f8a970b840f13591e4fce8fee6823c2-boy-cartoon-head-5.png" class="rounded-circle me-3 mx-auto mb-3 ml-4" width="70" alt="">
+        
+        <div>
+            <div class="fw-bold">John Doe </div>
+        <small class="text-muted" > UI Designer </small>
+            
+             </div>
+                   
+    </div>
+    <div class="d-flex align-items-center mb-3 mt-4">
+        <img src="images/laughing-man-head-avatar-free-png.png" class="rounded-circle me-3 mx-auto mb-3 ml-4" width="70" alt="">
+        
+
+        <div>
+            <div class="fw-bold">John Smith </div>
+        <small class="text-muted" > Backend Mentor </small>
+            
+             </div>
+                   
+    </div>
+    <div class="d-flex align-items-center mb-3 mt-4">
+        <img src="images/laughing-man-head-avatar-free-png.png" class="rounded-circle me-3 mx-auto mb-3 ml-4" width="70" alt="">
+
+        <div>
+            <div class="fw-bold">mark Lane </div>
+        <small class="text-muted" > Frontend Mentor </small>
+            
+             </div>
+             
+    </div>
+
+   
+    
+      
+</aside>
+
+
+
+
+
+   </div>
+
+        </div>
+
+
+
+
+<script src="./js/jquery.slim.min.js"></script>
+<script src="./js/bootstrap.bundle.min.js"></script>
+</div>
+</body>
+
+
+</html>
